@@ -291,6 +291,23 @@ footer small {
   font-size: 0.85rem;
 }
 
+.deploy-badge {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 4px 12px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: #1e40af;
+  background-color: #dbeafe;
+  border-radius: 999px;
+}
+
+body.dark .deploy-badge {
+  color: #bfdbfe;
+  background-color: #1e3a8a;
+}
+
 .theme-toggle {
   margin-top: 16px;
   padding: 7px 14px;

@@ -86,6 +86,11 @@ function Footer({ additionalInfo }) {
           Email
         </a>
       </p>
+      <p className="mt-3">
+        <span className="inline-block rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold tracking-wide text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-300">
+          Deployed with Vercel
+        </span>
+      </p>
     </footer>
   )
 }
